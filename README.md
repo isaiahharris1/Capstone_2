@@ -1,2 +1,3 @@
 # Capstone_2
-In this capstone I will be displaying all the top stores, loyal shoppers, and high-value categories from within the Emporium corporation.
+In this capstone, I will analyze transactional and customer data from EmporiUm to assess sales performance across assigned territories. The analysis will highlight top-performing stores, the most loyal and valuable customers, and the product categories generating the greatest revenue. Findings from this analysis will be supported by data visualizations and will culminate in strategic recommendations for future marketing efforts.
+I wiil be analyzing New York and New Jersey
